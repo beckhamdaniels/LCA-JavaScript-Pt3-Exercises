@@ -1,0 +1,153 @@
+h1 {
+  text-align: center;
+}
+
+img {
+  width: 25%;
+  height: auto;
+}
+
+.container {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-items: center;
+}
+
+.card {
+  border-radius: 20px;
+  border-bottom: 10px solid #9db4ab;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #abc4a1;
+  flex: 1 1 250px;
+  max-width: 350px;
+}
+
+header {
+  position: relative;
+  text-align: center;
+  padding: 15px 0;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+body {
+  background-color: #bbdb9b;
+}
+
+.form-wrapper {
+  background-color: #abc4a1;
+  border: 2px solid #9db4ab;
+  border-radius: 20px;
+  padding: 25px;
+  max-width: 500px;
+  margin: 30px auto;
+  font-family: sans-serif;
+}
+
+.form-wrapper h3 {
+  margin-top: 0;
+  text-align: center;
+  color: #333;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #9db4ab;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #4bcd7b;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#submit-btn:hover {
+  background-color: #3ba663;
+}
+
+.dev-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+  margin-top: 20px;
+}
+
+.dev-table th {
+  background-color: #9db4ab;
+  color: #333;
+  padding: 12px;
+  font-weight: bold;
+}
+
+.dev-table tr {
+  background-color: #abc4a1;
+}
+
+.dev-table td {
+  padding: 15px;
+  vertical-align: middle;
+  border-top: 1px solid #9db4ab;
+  border-bottom: 3px solid #9db4ab;
+}
+
+.dev-table tr:hover {
+  background-color: #9cb593;
+}
+
+.table-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.hire-badge {
+  background-color: #2ea44f;
+  color: white;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50px;
+  margin-bottom: 10px;
+  display: inline-block;
+  transition: all 0.2s ease;
+}
+
+.badge-hidden {
+  display: none !important;
+}
+
+.card-unavailable {
+  border-bottom-color: #d16d6d !important;
+  opacity: 0.85;
+}
